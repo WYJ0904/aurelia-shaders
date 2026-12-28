@@ -1,0 +1,79 @@
+# ==============================================================================
+# Aurelia Shaders - English Localization
+# ==============================================================================
+
+profile.LOW = Low (Performance)
+profile.MEDIUM = Medium (Balanced)
+profile.HIGH = High (Cinematic)
+profile.ULTRA = Ultra (Maximum Fidelity)
+
+screen.LIGHTING_SCREEN = Lighting & Shadows
+screen.WATER_SCREEN = Water & Underwater
+screen.ATMOSPHERE_SCREEN = Sky, Clouds & Dimensions
+screen.MATERIALS_SCREEN = PBR Materials & Weather
+screen.POST_SCREEN = Post-Processing & Color
+
+option.SHADOW_QUALITY = Shadow Quality
+value.SHADOW_QUALITY.0 = Low (1024)
+value.SHADOW_QUALITY.1 = Medium (2048)
+value.SHADOW_QUALITY.2 = High (2048 PCSS)
+value.SHADOW_QUALITY.3 = Ultra (4096 PCSS)
+
+option.AO_QUALITY = Ambient Occlusion (GTAO)
+value.AO_QUALITY.0 = Low
+value.AO_QUALITY.1 = Medium
+value.AO_QUALITY.2 = High
+value.AO_QUALITY.3 = Ultra
+
+option.VOXEL_GI_QUALITY = 3D Colored Lighting & GI
+value.VOXEL_GI_QUALITY.0 = Fast (No Voxel Grid)
+value.VOXEL_GI_QUALITY.1 = Voxel Colored Lights
+value.VOXEL_GI_QUALITY.2 = Voxel Colored Lights + GI Bounce
+
+option.HANDHELD_LIGHT_ENABLED = Dynamic Handheld Lighting
+option.SHADOW_SOFTNESS = Shadow Softness
+option.GI_BOUNCE_STRENGTH = Indirect GI Bounce Strength
+option.BLOCKLIGHT_INTENSITY = Block Light Intensity
+
+option.WATER_WAVES_ENABLED = Dynamic Water Waves
+option.CAUSTICS_ENABLED = Dynamic Water Caustics
+option.SSR_QUALITY = Reflection Quality (SSR)
+value.SSR_QUALITY.0 = Low
+value.SSR_QUALITY.1 = Medium
+value.SSR_QUALITY.2 = High
+value.SSR_QUALITY.3 = Ultra
+option.WATER_CLARITY = Water Clarity
+option.WATER_REFRACTION_STRENGTH = Water Refraction Strength
+option.UNDERWATER_GODRAYS_STRENGTH = Underwater Tyndall Beams
+
+option.VOLUMETRIC_QUALITY = Volumetric Lighting & Fog
+value.VOLUMETRIC_QUALITY.0 = Low
+value.VOLUMETRIC_QUALITY.1 = Medium
+value.VOLUMETRIC_QUALITY.2 = High
+value.VOLUMETRIC_QUALITY.3 = Ultra
+
+option.CLOUD_QUALITY = Volumetric Cloud Quality
+value.CLOUD_QUALITY.0 = Low
+value.CLOUD_QUALITY.1 = Medium
+value.CLOUD_QUALITY.2 = High
+value.CLOUD_QUALITY.3 = Ultra
+option.CLOUD_COVERAGE = Cloud Coverage
+option.FOG_DENSITY = Atmospheric Fog Density
+option.NETHER_HEAT_DISTORTION = Nether Heat Shimmer
+option.END_NEBULA_INTENSITY = End Nebula & Void Glow
+
+option.RAIN_PUDDLES_ENABLED = Rain Wetness & Puddles
+option.WAVING_FOLIAGE_ENABLED = Waving Foliage & Plants
+option.PBR_SPECULAR_INTENSITY = PBR Specular & Metal Intensity
+option.PROCEDURAL_NORMAL_STRENGTH = Surface Micro-Normal Relief
+option.GLASS_REFLECTION_STRENGTH = Glass Reflection & Fresnel
+
+option.TAA_ENABLED = Temporal Anti-Aliasing (TAA)
+option.BLOOM_ENABLED = HDR Bloom
+option.BLOOM_STRENGTH = Bloom Intensity
+option.TONEMAP_OPERATOR = Tone Mapping Curve
+value.TONEMAP_OPERATOR.0 = AgX Filmic (Recommended)
+value.TONEMAP_OPERATOR.1 = ACES Cinema
+option.AUTO_EXPOSURE_ENABLED = Adaptive Auto-Exposure
+option.EXPOSURE_BIAS = Exposure Bias
+option.SATURATION_BOOST = Color Vibrance

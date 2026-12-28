@@ -1,0 +1,79 @@
+# ==============================================================================
+# Aurelia Shaders - 简体中文本地化
+# ==============================================================================
+
+profile.LOW = 低画质（流畅优先）
+profile.MEDIUM = 中画质（均衡推荐）
+profile.HIGH = 高画质（电影品质）
+profile.ULTRA = 极致画质（渲染上限）
+
+screen.LIGHTING_SCREEN = 光照与阴影
+screen.WATER_SCREEN = 水面与水下渲染
+screen.ATMOSPHERE_SCREEN = 天空、云层与维度氛围
+screen.MATERIALS_SCREEN = 物理材质与雨天积水
+screen.POST_SCREEN = 后期处理与色彩管理
+
+option.SHADOW_QUALITY = 阴影质量
+value.SHADOW_QUALITY.0 = 低 (1024)
+value.SHADOW_QUALITY.1 = 中 (2048)
+value.SHADOW_QUALITY.2 = 高 (2048 PCSS)
+value.SHADOW_QUALITY.3 = 极致 (4096 PCSS)
+
+option.AO_QUALITY = 环境光遮蔽 (GTAO)
+value.AO_QUALITY.0 = 低
+value.AO_QUALITY.1 = 中
+value.AO_QUALITY.2 = 高
+value.AO_QUALITY.3 = 极致
+
+option.VOXEL_GI_QUALITY = 3D 彩色体素光照与全局光照
+value.VOXEL_GI_QUALITY.0 = 快速模式（关闭体素）
+value.VOXEL_GI_QUALITY.1 = 3D 彩色方块光与遮挡
+value.VOXEL_GI_QUALITY.2 = 3D 彩色光照 + GI 间接反弹
+
+option.HANDHELD_LIGHT_ENABLED = 手持动态光源（主/副手）
+option.SHADOW_SOFTNESS = 阴影柔和度
+option.GI_BOUNCE_STRENGTH = 间接光照反弹强度
+option.BLOCKLIGHT_INTENSITY = 方块光源亮度
+
+option.WATER_WAVES_ENABLED = 动态水面波浪
+option.CAUSTICS_ENABLED = 水下与水底动态焦散
+option.SSR_QUALITY = 屏幕空间反射 (SSR)
+value.SSR_QUALITY.0 = 低
+value.SSR_QUALITY.1 = 中
+value.SSR_QUALITY.2 = 高
+value.SSR_QUALITY.3 = 极致
+option.WATER_CLARITY = 水体清澈度
+option.WATER_REFRACTION_STRENGTH = 水体折射强度
+option.UNDERWATER_GODRAYS_STRENGTH = 水下丁达尔光束强度
+
+option.VOLUMETRIC_QUALITY = 体积光与体积雾
+value.VOLUMETRIC_QUALITY.0 = 低
+value.VOLUMETRIC_QUALITY.1 = 中
+value.VOLUMETRIC_QUALITY.2 = 高
+value.VOLUMETRIC_QUALITY.3 = 极致
+
+option.CLOUD_QUALITY = 体积云质量
+value.CLOUD_QUALITY.0 = 低
+value.CLOUD_QUALITY.1 = 中
+value.CLOUD_QUALITY.2 = 高
+value.CLOUD_QUALITY.3 = 极致
+option.CLOUD_COVERAGE = 云层覆盖率
+option.FOG_DENSITY = 大气雾气浓度
+option.NETHER_HEAT_DISTORTION = 下界热浪空气扭曲
+option.END_NEBULA_INTENSITY = 末地星云与虚空辉光
+
+option.RAIN_PUDDLES_ENABLED = 降雨湿润与地面积水
+option.WAVING_FOLIAGE_ENABLED = 植被随风摆动
+option.PBR_SPECULAR_INTENSITY = PBR 金属与高光反射强度
+option.PROCEDURAL_NORMAL_STRENGTH = 方块表面微法线凹凸
+option.GLASS_REFLECTION_STRENGTH = 玻璃菲涅耳反射强度
+
+option.TAA_ENABLED = 时间抗锯齿 (TAA)
+option.BLOOM_ENABLED = HDR 辉光 (Bloom)
+option.BLOOM_STRENGTH = 辉光强度
+option.TONEMAP_OPERATOR = 色调映射曲线
+value.TONEMAP_OPERATOR.0 = AgX 电影胶片（推荐）
+value.TONEMAP_OPERATOR.1 = ACES 影院级
+option.AUTO_EXPOSURE_ENABLED = 自适应自然曝光
+option.EXPOSURE_BIAS = 曝光补偿
+option.SATURATION_BOOST = 色彩饱和度增强
